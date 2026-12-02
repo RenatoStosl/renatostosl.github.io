@@ -33,7 +33,9 @@
 
 .hero-kicker {
   display: inline-flex;
+  flex-wrap: wrap;
   align-items: center;
+  white-space: nowrap;
   gap: var(--space-3);
   margin-bottom: var(--space-6);
   font-family: var(--font-mono);
